@@ -1,0 +1,5 @@
+# Formal Conjectures eligibility
+
+The main branch has no matching MathOverflow 165301 entry in the directory listing. An upstream issue search also returned no match. The repository excludes new solved MathOverflow entries, even when they were settled recently. It allows updates to existing open entries and closely related solved variants alongside a genuinely open conjecture. The present standalone disproof falls outside the normal new-entry route. [MathOverflow directory policy](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Mathoverflow/README.md)
+
+The exact Lean proof is 571 lines. For lengthy research proofs, upstream requests an external Palomar registry entry via its formal-proof attribute. The pinned [certificate and repository](https://github.com/Govindest/coclass-two-counterexample/tree/e7d8e89f471fe7b380e0fb700cdc49a1b005f0bf) can be used for reference if maintainers indicate an eligible route. Their process requires a contribution issue, Google CLA, and a build against upstream. No upstream issue or PR was opened. [Contribution guide](https://github.com/google-deepmind/formal-conjectures/blob/main/CONTRIBUTING.md)
