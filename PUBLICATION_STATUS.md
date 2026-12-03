@@ -8,7 +8,7 @@
 | arXiv math.GR | Source-only archive and instructions prepared | Human scholarly byline, license and category endorsement check pending. [Submission preparation](submission/ARXIV.md) |
 | Journal of Group Theory | Manuscript package and cover letter drafted | Human mathematical review, byline and publisher AI-policy resolution pending. [Journal package](submission/JOURNAL_OF_GROUP_THEORY.md) |
 | Formal Conjectures | Contribution route investigated | No existing matching entry found. Its MathOverflow directory excludes new solved entries. [Eligibility note](submission/FORMAL_CONJECTURES.md) |
-| Expert feedback | Private contact route verified | Marco Ruscitti's published contact route and the MathOverflow policy are documented. [Contact investigation](submission/EXPERT_FEEDBACK.md) |
+| Expert feedback | Independent review requested | Four individual emails were sent on December 2, 2026. The messages included the manuscript, the repository, the formal verification scope and the substantive AI contribution disclosure. Human review and mathematical priority remain unconfirmed. |
 | LeftToSolve | Owner-approved filing in persistent backoff | Immediate coordinated retry 6 on December 2, 2026 found no duplicate and stopped when the open-rejections endpoint returned HTTP 503. No PR receipt. The same checked branch remains staged. [Exact branch commit](https://github.com/Govindest/open-math-agents1/blob/9ad98d2265ad78aedb1bc45f22338800ca5e8724/proofs/mo-165301.lean) |
 
 See the [local verification record](verification/LOCAL_CHECKS.md) and the [literature audit](LITERATURE_AUDIT.md). Human peer review, mathematical priority, and publication acceptance remain unconfirmed.
