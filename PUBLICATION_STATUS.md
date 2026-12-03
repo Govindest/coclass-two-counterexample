@@ -2,9 +2,9 @@
 
 | Channel | State | Receipt or dependency |
 | --- | --- | --- |
-| GitHub | Public research repository, version 1.0.0 | [Repository](https://github.com/Govindest/coclass-two-counterexample) · [Release](https://github.com/Govindest/coclass-two-counterexample/releases/tag/v1.0.0) |
-| Palomar Registry | Preparing the pinned preflight for the order-729 proof | [Mechanical preflight workflow](https://github.com/Govindest/coclass-two-counterexample/actions/workflows/palomar-preflight.yml) · [Agent intake requirements](https://submit.palomar-registry.org/llms.txt) |
-| Zenodo | Metadata and requirements prepared | Authenticated deposit access and eligibility under the human authorship policy remain unverified. DOI pending. [Deposit preparation](submission/ZENODO.md) |
+| GitHub | Published December 3, 2026 at 00:13 UTC | [Repository](https://github.com/Govindest/coclass-two-counterexample) · [Release v1.0.0](https://github.com/Govindest/coclass-two-counterexample/releases/tag/v1.0.0) · [Pinned commit](https://github.com/Govindest/coclass-two-counterexample/commit/04dec6550f3c9625f6b82f70a2699d6d2a9353a4) |
+| Palomar Registry | Order-729 proof rebuilt locally. Full preflight running. | [Mechanical preflight run](https://github.com/Govindest/coclass-two-counterexample/actions/runs/47001428189) · Snapshot authorization confirmation pending under the [agent intake requirements](https://submit.palomar-registry.org/llms.txt). |
+| Zenodo | Metadata and requirements prepared | Authenticated deposit access and eligibility under the human authorship policy remain unverified. No DOI has been assigned. [Deposit preparation](submission/ZENODO.md) |
 | arXiv math.GR | Source-only archive and instructions prepared | Human scholarly byline, license and category endorsement check pending. [Submission preparation](submission/ARXIV.md) |
 | Journal of Group Theory | Manuscript package and cover letter drafted | Human mathematical review, byline and publisher AI-policy resolution pending. [Journal package](submission/JOURNAL_OF_GROUP_THEORY.md) |
 | Expert feedback | Private contact route verified | Marco Ruscitti's published contact route and the MathOverflow policy are documented. [Contact investigation](submission/EXPERT_FEEDBACK.md) |
