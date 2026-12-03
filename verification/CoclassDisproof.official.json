@@ -1,0 +1,16 @@
+{
+  "file": "proofs/mo-165301.lean",
+  "type": "proof",
+  "problem": "mo-165301",
+  "ok": true,
+  "kind": "open",
+  "polarity": "disproof",
+  "theorem": "OMA.disproof",
+  "imports": "OMAStatements.S_mo_165301",
+  "errors": [],
+  "target": "type_of% @OMA.S_mo_165301.main",
+  "decl": "OMA.S_mo_165301.main",
+  "prerequisite": "statements/mo-165301.lean",
+  "verdict": "accepted",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound"
+}

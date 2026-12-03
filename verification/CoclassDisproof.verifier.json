@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "rc": 0,
+  "errors": [],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "seconds": 34.8,
+  "verifier": "c8fceef9db8f150c"
+}

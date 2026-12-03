@@ -1,0 +1,62 @@
+version: "v0.4"
+project:
+  name: "A coclass-two counterexample to the second-center inclusion"
+  description: >-
+    An explicit order-729 two-generator group refutes the first of two
+    assertions in MathOverflow question 165301 and hence refutes their
+    Lean conjunction. The certified witness has order three, lies in
+    the second center, and lies outside the third lower central subgroup.
+  authors: ["MathLab formalization project"]
+  responsible_maintainers: [{name: "Govind Ramanan", github: "Govindest"}]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.GR", "math.LO"]
+  msc2020: ["20D15", "03B35"]
+sources:
+  - title: "Counterexample to the second-center inclusion in coclass two"
+    type: "original-proof"
+    relationship: "other"
+    note: "This records the origin of the proof in the project, with no claim of established priority."
+  - title: "Questions about some finite p-groups of coclass 2"
+    contributors: [{name: "Marco Ruscitti", role: "Problem proposer"}]
+    id: "https://mathoverflow.net/questions/165301"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+related_formalizations:
+  - id: "https://github.com/Govindest/open-math-agents1/blob/9ad98d2265ad78aedb1bc45f22338800ca5e8724/proofs/mo-165301.lean"
+    relationship: "adapts"
+    note: "Ports the proof to the module system. The statement was formalized by liquidk in lefttosolve2/open-math-agents PR 136107."
+status:
+  scope: >-
+    The registered declaration negates the full Lean conjunction by instantiating p = 3.
+    The general odd-prime family and affirmative Frattini result are supplied as informal proofs.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex", "OpenAI GPT-6.2 Sol"]
+      framework: "MathLab and Codex"
+      tool_setup: "Lean, Mathlib, exact Python and C++ computation, model cross-checks"
+      cost:
+        spend_usd: "not tracked separately for this port"
+        hardware: "local machine and API workers"
+      prompting_notes: "Find and independently check a counterexample under all source hypotheses."
+  spend_usd: "not tracked separately for this formalization"
+  notes: "The maintainer directed the investigation and authorized release. AI agents produced the research draft and formal proof and cross-checked them."
+fidelity:
+  divergences: "The Claim definition repeats the exact source proposition. The solution refutes its conjunction via the first assertion at p = 3. The all-prime manuscript is outside this certificate."
+review:
+  status: "Local machine checks and automated cross-checks"
+  reviewers: []
+  notes: "No human peer review or Palomar acceptance is asserted."
+alignment:
+  namespace: "OMA"
+  statements:
+    - source: "LeftToSolve mo-165301, formal conjunction of the two MathOverflow questions"
+      lean: "OMA.disproof"
+      module: "Solution"
+      status: "proved"
+      note: "Uses the order-729 witness to disprove the inclusion. The other assertion is proved in the manuscript."
+acknowledgements: "Ruscitti for the question, liquidk for the formalized statement, and Lean and Mathlib contributors."
