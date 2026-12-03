@@ -19,14 +19,14 @@ index zero, so its index two is the classical third lower central subgroup.
 
 namespace OMA.S_mo_165301
 
-def HallRegularAt (p : ℕ) (G : Type*) [Group G] : Prop :=
+@[expose] def HallRegularAt (p : ℕ) (G : Type*) [Group G] : Prop :=
   ∀ a b : G, ∃ c ∈ ⁅Subgroup.closure ({a, b} : Set G), Subgroup.closure ({a, b} : Set G)⁆,
     a ^ p * b ^ p = (a * b) ^ p * c ^ p
 
-def PowerfulAtOddPrime (p : ℕ) (G : Type*) [Group G] : Prop :=
+@[expose] def PowerfulAtOddPrime (p : ℕ) (G : Type*) [Group G] : Prop :=
   commutator G ≤ Subgroup.closure (Set.range fun g : G => g ^ p)
 
-def Claim : Prop := ∀ (p n : ℕ), Nat.Prime p → p ≠ 2 →
+@[expose] def Claim : Prop := ∀ (p n : ℕ), Nat.Prime p → p ≠ 2 →
     ∀ (G : Type*) [Group G] [Finite G], Nat.card G = p ^ n →
     Group.rank G = 2 → Group.nilpotencyClass G + 2 = n →
     ¬ HallRegularAt p G → ¬ PowerfulAtOddPrime p G →

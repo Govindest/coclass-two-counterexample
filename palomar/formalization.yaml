@@ -6,18 +6,20 @@ project:
     assertions in MathOverflow question 165301 and hence refutes their
     Lean conjunction. The certified witness has order three, lies in
     the second center, and lies outside the third lower central subgroup.
-  authors: ["MathLab formalization project"]
+  authors: ["Govind Ramanan"]
   responsible_maintainers: [{name: "Govind Ramanan", github: "Govindest"}]
   license: "Apache-2.0"
 classification:
   arxiv: ["math.GR", "math.LO"]
   msc2020: ["20D15", "03B35"]
 sources:
-  - title: "Counterexample to the second-center inclusion in coclass two"
-    type: "original-proof"
-    relationship: "other"
-    note: "This records the origin of the proof in the project, with no claim of established priority."
+  - title: "MathLab order-729 disproof of mo-165301"
+    type: "other"
+    id: "https://github.com/Govindest/open-math-agents1/blob/9ad98d2265ad78aedb1bc45f22338800ca5e8724/proofs/mo-165301.lean"
+    relationship: "adapts"
+    note: "The same project previously published the exact order-729 formal proof at this revision. This submission ports it to the Lean module system."
   - title: "Questions about some finite p-groups of coclass 2"
+    type: "web discussion"
     contributors: [{name: "Marco Ruscitti", role: "Problem proposer"}]
     id: "https://mathoverflow.net/questions/165301"
     relationship: "background"
@@ -44,7 +46,7 @@ automation:
         hardware: "local machine and API workers"
       prompting_notes: "Find and independently check a counterexample under all source hypotheses."
   spend_usd: "not tracked separately for this formalization"
-  notes: "The maintainer directed the investigation and authorized release. AI agents produced the research draft and formal proof and cross-checked them."
+  notes: "Govind Ramanan directed the investigation and takes responsibility for the Lean formalization. OpenAI agents made substantive contributions to mathematical discovery, counterexample construction, proof development, Lean formalization, computational reconstruction, automated verification, literature searches, and drafting. The review recorded here is automated."
 fidelity:
   divergences: "The Claim definition repeats the exact source proposition. The solution refutes its conjunction via the first assertion at p = 3. The all-prime manuscript is outside this certificate."
 review:
