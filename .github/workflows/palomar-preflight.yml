@@ -2,7 +2,7 @@ name: Palomar mechanical preflight
 on:
   workflow_dispatch:
   push:
-    tags: ['v*']
+    tags: ['v1.*']
 
 permissions:
   contents: read

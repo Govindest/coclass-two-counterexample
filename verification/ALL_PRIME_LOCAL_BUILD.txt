@@ -1,0 +1,15 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+⚠ [18250/18270] Built Challenge (23s)
+warning: Challenge.lean:11:8: declaration uses `sorry`
+✔ [18253/18270] Built CyclicNorm (23s)
+✔ [18256/18270] Built OddPrimeAction (25s)
+✔ [18258/18270] Built PowerWork (12s)
+✔ [18260/18270] Built SeriesWork (13s)
+✔ [18262/18270] Built CenterWork (14s)
+✔ [18264/18270] Built FrattiniWork (10s)
+✔ [18266/18270] Built FamilyProof (7.9s)
+✔ [18268/18270] Built Solution (7.1s)
+Build completed successfully (18270 jobs).
+'CoclassTwo.AllPrime.second_center_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoclassTwo.OddPrime.family_all_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoclassTwo.Classification.cyclicNorm_eq_zero_of_short' depends on axioms: [propext, Classical.choice, Quot.sound]

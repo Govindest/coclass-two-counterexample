@@ -1,0 +1,18 @@
+name: Palomar odd-prime mechanical preflight
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@351a8fde2398f75215fc3e4ada37061d0ef4f151
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+      request_id: coclass00002
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"all-prime","comparator_config_path":"all-prime/comparator.json","formalization_metadata_path":"all-prime/formalization.yaml","authorization_relationship":"I have approval from a responsible author or maintainer"}'

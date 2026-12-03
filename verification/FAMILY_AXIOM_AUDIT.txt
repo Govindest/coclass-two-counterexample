@@ -1,0 +1,2 @@
+'CoclassTwo.OddPrime.family_all_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CoclassTwo.OddPrime.family_second_center_noninclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

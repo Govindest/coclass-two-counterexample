@@ -1,0 +1,10 @@
+p=2, h=1, r=2, twist=0: 32 elements, centers 2/8, inclusion False
+p=2, h=1, r=2, twist=1: 32 elements, centers 2/8, inclusion False
+p=2, h=1, r=3, twist=0: 64 elements, centers 4/16, inclusion False
+p=2, h=1, r=3, twist=1: 64 elements, centers 4/16, inclusion False
+p=2, h=2, r=3, twist=0: 256 elements, centers 2/8, inclusion False
+p=2, h=2, r=3, twist=1: 256 elements, centers 2/8, inclusion True
+p=3, h=1, r=2, twist=0: 729 elements, centers 3/27, inclusion False
+p=3, h=1, r=2, twist=1: 729 elements, centers 3/27, inclusion True
+p=3, h=1, r=3, twist=0: 2187 elements, centers 9/81, inclusion False
+p=3, h=1, r=3, twist=1: 2187 elements, centers 9/81, inclusion True

@@ -2,6 +2,8 @@
 
 | Channel | State | Receipt or dependency |
 | --- | --- | --- |
+| GitHub v2.0.0 | Release candidate built and checked locally | [Release notes](RELEASE_NOTES.md) · [Expanded manuscript](manuscript/expanded/coclass-two-expanded.pdf) |
+| Palomar odd-prime theorem | Intake prepared; exact snapshot approval and remote preflight pending | [Comparison declaration and routing](submission/PALOMAR_ALL_PRIME.md) |
 | GitHub | Published December 3, 2026 at 00:13 UTC | [Repository](https://github.com/Govindest/coclass-two-counterexample) · [Release v1.0.0](https://github.com/Govindest/coclass-two-counterexample/releases/tag/v1.0.0) · [Pinned commit](https://github.com/Govindest/coclass-two-counterexample/commit/04dec6550f3c9625f6b82f70a2699d6d2a9353a4) |
 | Palomar Registry | Intake received. Registry verification passed. Editorial review pending. | Receipt `h2rk6xhmjz3q` for [approved snapshot e7d8e89](https://github.com/Govindest/coclass-two-counterexample/commit/e7d8e89f471fe7b380e0fb700cdc49a1b005f0bf). [Full mechanical preflight passed](https://github.com/Govindest/coclass-two-counterexample/actions/runs/47003107756), including Lean, NanoDa and con-ron. Govind Ramanan takes responsibility for the formalization, with [substantive AI contributions disclosed](AI_CONTRIBUTIONS.md). [Passing registry verification](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47004415109). Public registry entry and ID pending. |
 | Zenodo | Pinned archive, PDF, metadata and checksums prepared | Authenticated deposit access and eligibility under the human authorship policy remain unverified. No DOI has been assigned. [Deposit preparation](submission/ZENODO.md) |

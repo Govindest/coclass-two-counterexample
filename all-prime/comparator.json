@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["CoclassTwo.AllPrime.second_center_counterexample"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

@@ -1,0 +1,64 @@
+version: "v0.4"
+project:
+  name: "Odd-prime coclass-two counterexamples to the second-center inclusion"
+  description: >-
+    For every odd prime p there is a finite two-generator p-group of order
+    p^(p+3) and class p+1 satisfying the nonregularity, nonpowerfulness,
+    Frattini-centralizer and second-center quotient hypotheses in MathOverflow
+    question 165301 whose second center has an element of order p outside the
+    third lower central subgroup.
+  authors: ["Govind Ramanan"]
+  responsible_maintainers: ["Govind Ramanan"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.GR", "math.LO"]
+  msc2020: ["20D15", "03B35"]
+sources:
+  - title: "A coclass-two counterexample to the second-center inclusion"
+    type: "other"
+    id: "https://github.com/Govindest/coclass-two-counterexample/blob/v1.0.0/manuscript/manuscript.md"
+    relationship: "formalizes"
+    note: "Prior project manuscript gives the mathematical construction over every odd prime."
+  - title: "Questions about some finite p-groups of coclass 2"
+    type: "web discussion"
+    contributors: [{name: "Marco Ruscitti", role: "Problem proposer"}]
+    id: "https://mathoverflow.net/questions/165301"
+    relationship: "background"
+    note: "Expert feedback was requested. No endorsement is claimed."
+  - title: "On the isomorphism problem for modular group algebras of elementary abelian-by-cyclic p-groups"
+    type: "paper"
+    authors: ["Czesław Bagiński"]
+    id: "https://doi.org/10.4064/cm-82-1-125-136"
+    relationship: "background"
+    note: "Prior work on cyclic lift and action data. The arbitrary-coclass classification is outside the compared declaration."
+related_formalizations:
+  - id: "https://github.com/Govindest/coclass-two-counterexample/blob/e7d8e89f471fe7b380e0fb700cdc49a1b005f0bf/palomar/Solution.lean"
+    relationship: "adapts"
+    note: "Earlier checked declaration refutes the two-part conjunction using the order-729 instance. The present theorem quantifies over each odd prime."
+status:
+  scope: "One existential counterexample theorem, uniform over all odd primes."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex", "OpenAI GPT-6.2 Sol"]
+      framework: "MathLab and Codex"
+      tool_setup: "Lean, Mathlib, exact Python and C++ computation, and independent model cross-checks"
+  notes: "Govind Ramanan directed the investigation and previously took responsibility for its Lean formalization. OpenAI models contributed substantively to discovery, mathematical proof development, Lean formalization, computational reconstruction, automated verification, literature comparison, and drafting."
+fidelity:
+  divergences: "The compared theorem isolates and refutes the first of Ruscitti's questions at each odd prime. The affirmative Frattini equality and arbitrary-coclass structure results appear in the mathematical manuscript."
+review:
+  status: "Local kernel verification and AI-assisted mathematical cross-checks"
+  reviewers: []
+  notes: "Human review, publication acceptance, and mathematical priority remain unconfirmed."
+alignment:
+  namespace: "CoclassTwo.AllPrime"
+  statements:
+    - source: "First assertion of MathOverflow 165301"
+      lean: "CoclassTwo.AllPrime.second_center_counterexample"
+      module: "Solution"
+      status: "proved"
+      note: "Constructs a counterexample for every odd prime, with all original hypotheses."
+acknowledgements: "Marco Ruscitti for the question, liquidk for the LeftToSolve statement, and the Lean and Mathlib contributors."

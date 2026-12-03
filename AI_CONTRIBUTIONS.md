@@ -5,3 +5,6 @@ OpenAI Codex and MathLab workers using OpenAI models contributed to the mathemat
 The original question is by Marco Ruscitti. GitHub user liquidk formalized the question's two claims as a conjunction. The Lean and Mathlib projects supply the trusted formal environment. The preserved certificate and its registry adapter certify the finite order-729 disproof. The manuscript supplies an argument for all odd primes. Automated and kernel checks do not constitute independent human mathematical review.
 
 The Linux and macOS reproduction steps use no model calls or external paid services. No campaign spending allocation was changed for this release.
+
+
+For the v2 development, OpenAI models implemented the symbolic odd-prime Lean construction and proofs of all hypotheses, cross-checked the split and nonsplit classification, wrote exact group-operation replay programs, compared the results with prior literature and drafted the expanded manuscript and release metadata. The named responsible Lean formalization author is Govind Ramanan. A mathematical manuscript byline and independent human specialist review remain open.
